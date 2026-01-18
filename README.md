@@ -1,9 +1,5 @@
 <p align="center">I ❤️ solve great challenges using tech. <br><br> Software developer driven by solving complex problems through technology. I'm always eager to learn and grow, constantly improving my technical skills, writing cleaner code, and contributing to high-quality projects — all while embracing the fundamentals of agile development.</p>&nbsp;
 
-<div  align="center" style="margin-bottom:100px">
-<img width=55% align="center"  src="https://github-readme-streak-stats.herokuapp.com?user=TiagoDSLima&theme=radical&mode=weekly" />
-<img width=40% align="center" src="https://github-readme-stats-git-main-rafaelalexandrino.vercel.app/api/top-langs/?username=TiagoDSLima&show_icons=true&theme=radical&layout=compact" />
- </div>
  
  &nbsp;
  &nbsp;
